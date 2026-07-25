@@ -1,5 +1,0 @@
-{
-    "code": 500,
-    "status": "SERVER_ERROR",
-    "data": "An unexpected error occurred."
-}
