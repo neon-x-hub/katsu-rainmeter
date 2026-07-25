@@ -16,8 +16,8 @@ Designed for distraction-free setups with a focus on dark mode aesthetics, high 
 ## Featured Widgets & Modules
 
 * **Date & Time:** Minimal Japanese digital clock ($22\text{時 } 38\text{分}$) and date ($7\text{月 } 25\text{日}$).
-* **Kanji Daily Card:** Displays Kanji character, English definition, and $On$/$Kun$ readings (e.g., **戛** - *halberd*).
-* **Prayer Times Tracker:** Vertical prayer schedule widget featuring dynamic time tracking for Fajr, Shorouq, Duhr, Asr, Maghrib, and Isha.
+* **Kanji Daily Card:** Displays Kanji character, English definition, and $On$/ $Kun$ readings (e.g., **戛** - *halberd*). It is linked to [Jisho](https://jisho.org/) online dictionary.
+* **Prayer Times Tracker:** Vertical prayer schedule widget featuring dynamic time tracking for Fajr, Shorouq, Duhr, Asr, Maghrib, and Isha. Automatic region detection via IP (it can a bit off tho, but for me it is better than resetting it manually each time i travel).
 * **Centered Wallpaper / Accent:** Minimalist manga artwork focus frame.
 
 The widgets provided are versions that I personally edited based on already existing ones.
